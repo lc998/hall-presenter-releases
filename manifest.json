@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.10.0",
+  "latest": "0.10.2",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.0/HallPresenter.zip",
-      "size": 174904149,
-      "sha256": "0fb8e31788b38fd33d01c68cb91b7151fbe41e0daa2d071fc089fd2f1b652890",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.2/HallPresenter.zip",
+      "size": 174913763,
+      "sha256": "46efba0992ab17c16daec4f5e524184ed3d514c4f87938ed9b6bfdda229adc14",
       "executable": "HallPresenter.exe",
-      "version": "0.10.0"
+      "version": "0.10.2"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.0/HallPresenter-linux.tar.gz",
-      "size": 205409668,
-      "sha256": "b9fe58fc60817c5a5644e893230d7ceb51255339e8229cf5ab8db2a13e9b8925",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.2/HallPresenter-linux.tar.gz",
+      "size": 205423448,
+      "sha256": "d57311ac5e513d81b49afe8267a217c1bf028024af8463c57b64b02ec90d952b",
       "executable": "HallPresenter",
-      "version": "0.10.0"
+      "version": "0.10.2"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.0/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.10.2",
+      "date": "2026-12-04",
+      "notes": {
+        "sv": "Nyheter\n- Infoga → Bibeltext… hittar nu ett bibelställe när du skriver några av dess ord.\n- Högerpil efter en sångs sista bild visar först en tom bild och sedan nästa sångs första vers, och markeringen följer med.\n\nFelrättningar\n- En bibelsida visar nu alla verser som får plats, inte bara en.\n- En bakgrund går att byta under presentation: programmet går till Redigera och använder den.",
+        "en": "New\n- Insert → Bible passage... now finds a passage when you type some of its words.\n- Right arrow after a song's last slide first shows a blank page, then the next song's first verse, and the selection follows.\n\nBug fixes\n- A Bible page now shows every verse that fits, not just one.\n- A background can be changed while presenting: the program goes to Edit and uses it.",
+        "es": "Novedades\n- Insertar → Pasaje bíblico... ahora encuentra un pasaje al escribir algunas de sus palabras.\n- La flecha derecha tras la última diapositiva de una canción muestra primero una página en blanco y luego la primera estrofa de la siguiente, y la selección la sigue.\n\nCorrecciones\n- Una página de la Biblia muestra ahora todos los versículos que caben, no solo uno.\n- Se puede cambiar el fondo durante la presentación: el programa pasa a Editar y lo usa.",
+        "fr": "Nouveautés\n- Insérer → Passage biblique... trouve maintenant un passage quand vous tapez quelques-uns de ses mots.\n- La flèche droite après la dernière diapositive d'un chant affiche d'abord une page vide, puis le premier couplet du chant suivant, et la sélection suit.\n\nCorrections\n- Une page biblique affiche maintenant tous les versets qui tiennent, pas un seul.\n- Le fond peut être changé pendant la présentation : le programme passe en mode Modifier et l'utilise."
+      }
+    },
     {
       "version": "0.10.0",
       "date": "2026-12-03",
@@ -171,18 +181,8 @@
         "es": "- Mejoras de estabilidad.\n- Correcciones de errores generales.",
         "fr": "- Amélioration de la stabilité.\n- Corrections de bugs générales."
       }
-    },
-    {
-      "version": "0.8.12",
-      "date": "2026-11-15",
-      "notes": {
-        "sv": "- Förbättrad stabilitet.\n- Allmänna felrättningar.\n- Nya funktioner.",
-        "en": "- Stability improvements.\n- General bug fixes.\n- New features.",
-        "es": "- Mejoras de estabilidad.\n- Correcciones de errores generales.\n- Nuevas funciones.",
-        "fr": "- Amélioration de la stabilité.\n- Corrections de bugs générales.\n- Nouvelles fonctionnalités."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-03T22:31:09Z"
+  "published": "2026-12-04T13:48:06Z"
 }

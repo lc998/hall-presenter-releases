@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.10.2",
+  "latest": "0.10.4",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.2/HallPresenter.zip",
-      "size": 174913763,
-      "sha256": "46efba0992ab17c16daec4f5e524184ed3d514c4f87938ed9b6bfdda229adc14",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.4/HallPresenter.zip",
+      "size": 175000641,
+      "sha256": "e6647fe3f94b4e52012490a0f2ce7578644e397298c950acde53377ccd1db7f1",
       "executable": "HallPresenter.exe",
-      "version": "0.10.2"
+      "version": "0.10.4"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.2/HallPresenter-linux.tar.gz",
-      "size": 205423448,
-      "sha256": "d57311ac5e513d81b49afe8267a217c1bf028024af8463c57b64b02ec90d952b",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.4/HallPresenter-linux.tar.gz",
+      "size": 205496412,
+      "sha256": "e58eab333e4cd3a94ebd26c514f3b55e283fa89535ac3e4f21a7b38d64b2ee75",
       "executable": "HallPresenter",
-      "version": "0.10.2"
+      "version": "0.10.4"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.2/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.10.4",
+      "date": "2026-12-05",
+      "notes": {
+        "sv": "Nyheter\n- Musikerna kan lägga anteckningar vid sångens ord från sina egna surfplattor, med Lägg till anteckning på bandets sångsida.\n- Bildöversikten kan visa förhandsvisningen och det delade biblioteket bredvid sig, med panelknappen längst till höger.\n\nFelrättningar\n- QR-koden på scenskärmen öppnar nu sidan där en skärm väljs.\n- En ackordrad läggs inte längre in ovanför ord som redan har en.",
+        "en": "New\n- Musicians can put notes beside a song's words from their own tablets, with Add a note on the band's song page.\n- The slide overview can show the preview and the shared library beside it, with the panel button on the far right.\n\nBug fixes\n- The QR code on the stage screen now opens the page where a screen is chosen.\n- A chord line is no longer added above words that already have one.",
+        "es": "Novedades\n- Los músicos pueden poner notas junto a la letra desde sus propias tabletas, con Añadir una nota en la página de canciones de la banda.\n- La vista de diapositivas puede mostrar la vista previa y la biblioteca compartida a su lado, con el botón del panel a la derecha del todo.\n\nCorrecciones\n- El código QR de la pantalla de escenario ahora abre la página donde se elige una pantalla.\n- Ya no se añade una línea de acordes sobre una letra que ya tiene una.",
+        "fr": "Nouveautés\n- Les musiciens peuvent placer des notes à côté des paroles depuis leurs propres tablettes, avec Ajouter une note sur la page des chants du groupe.\n- La vue des diapositives peut afficher l'aperçu et la bibliothèque partagée à côté d'elle, avec le bouton du panneau tout à droite.\n\nCorrections\n- Le code QR de l'écran de scène ouvre maintenant la page où l'on choisit un écran.\n- Une ligne d'accords n'est plus ajoutée au-dessus de paroles qui en ont déjà une."
+      }
+    },
     {
       "version": "0.10.2",
       "date": "2026-12-04",
@@ -171,18 +181,8 @@
         "es": "- Mejoras de estabilidad.\n- Correcciones de errores generales.",
         "fr": "- Amélioration de la stabilité.\n- Corrections de bugs générales."
       }
-    },
-    {
-      "version": "0.8.14",
-      "date": "2026-11-15",
-      "notes": {
-        "sv": "- Förbättrad stabilitet.\n- Allmänna felrättningar.",
-        "en": "- Stability improvements.\n- General bug fixes.",
-        "es": "- Mejoras de estabilidad.\n- Correcciones de errores generales.",
-        "fr": "- Amélioration de la stabilité.\n- Corrections de bugs générales."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-04T13:49:57Z"
+  "published": "2026-12-05T10:13:32Z"
 }

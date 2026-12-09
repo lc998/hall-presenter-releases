@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.10.4",
+  "latest": "0.10.6",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.4/HallPresenter.zip",
-      "size": 175000641,
-      "sha256": "e6647fe3f94b4e52012490a0f2ce7578644e397298c950acde53377ccd1db7f1",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.6/HallPresenter.zip",
+      "size": 175018289,
+      "sha256": "6d8a4aa551d86f0a182e925dbaa43167e8855859b57077685d331bf61b23e808",
       "executable": "HallPresenter.exe",
-      "version": "0.10.4"
+      "version": "0.10.6"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.4/HallPresenter-linux.tar.gz",
-      "size": 205496412,
-      "sha256": "e58eab333e4cd3a94ebd26c514f3b55e283fa89535ac3e4f21a7b38d64b2ee75",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.6/HallPresenter-linux.tar.gz",
+      "size": 205520844,
+      "sha256": "955ef6fed12f08bb096bee7826bf6446668b68bd516c418598cffd289d91dd55",
       "executable": "HallPresenter",
-      "version": "0.10.4"
+      "version": "0.10.6"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.4/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.10.6",
+      "date": "2026-12-09",
+      "notes": {
+        "sv": "Nyheter\n- Under live visar ett klick på en del eller sida den först i förhandsvisningen, och ett andra klick visar den på skärmen.\n- Sångens Bakgrund-meny kan visa bara bakgrunder, med Bara bakgrunder, och en liten förhandsvisning bredvid visar sångens egen bakgrund.\n\nFelrättningar\n- En loop med filmer och animationer före gudstjänsten får inte längre programmet att hacka varje gång den går vidare till nästa.\n- Scenskärmen visar nu samma bibelverser som projektorn.",
+        "en": "New\n- While live, a click on a part or page shows it in the preview first, and a second click puts it on the screen.\n- A song's Background menu can list only backgrounds, with Backgrounds only, and a small preview beside it shows the song's own background.\n\nBug fixes\n- A loop of films and animations before the service no longer makes the program stutter each time it moves to the next one.\n- The stage screen now shows the same Bible verses as the projector.",
+        "es": "Novedades\n- En directo, un clic en una parte o página la muestra primero en la vista previa, y un segundo clic la pone en la pantalla.\n- El menú Fondo de una canción puede mostrar solo fondos, con Solo fondos, y una pequeña vista previa a su lado muestra el fondo propio de la canción.\n\nCorrecciones\n- Un bucle de vídeos y animaciones antes del culto ya no hace que el programa se entrecorte cada vez que pasa al siguiente.\n- La pantalla de escenario ahora muestra los mismos versículos de la Biblia que el proyector.",
+        "fr": "Nouveautés\n- En direct, un clic sur une partie ou une page l'affiche d'abord dans l'aperçu, et un second clic la met à l'écran.\n- Le menu Arrière-plan d'un chant peut n'afficher que les arrière-plans, avec Arrière-plans uniquement, et un petit aperçu à côté montre l'arrière-plan propre au chant.\n\nCorrections\n- Une boucle de vidéos et d'animations avant le culte ne fait plus saccader le programme chaque fois qu'elle passe à la suivante.\n- L'écran de scène affiche maintenant les mêmes versets de la Bible que le projecteur."
+      }
+    },
     {
       "version": "0.10.4",
       "date": "2026-12-05",
@@ -171,18 +181,8 @@
         "es": "- Mejoras de estabilidad.\n- Correcciones de errores generales.\n- Nuevas funciones.",
         "fr": "- Amélioration de la stabilité.\n- Corrections de bugs générales.\n- Nouvelles fonctionnalités."
       }
-    },
-    {
-      "version": "0.8.16",
-      "date": "2026-11-16",
-      "notes": {
-        "sv": "- Förbättrad stabilitet.\n- Allmänna felrättningar.",
-        "en": "- Stability improvements.\n- General bug fixes.",
-        "es": "- Mejoras de estabilidad.\n- Correcciones de errores generales.",
-        "fr": "- Amélioration de la stabilité.\n- Corrections de bugs générales."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-05T10:39:00Z"
+  "published": "2026-12-09T10:42:37Z"
 }

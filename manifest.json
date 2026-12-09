@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.10.6",
+  "latest": "0.10.8",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.6/HallPresenter.zip",
-      "size": 175018289,
-      "sha256": "6d8a4aa551d86f0a182e925dbaa43167e8855859b57077685d331bf61b23e808",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.8/HallPresenter.zip",
+      "size": 175021617,
+      "sha256": "43b961100ca619ca7f42a1fc9e939255373191142a85256c899b5289861b01cc",
       "executable": "HallPresenter.exe",
-      "version": "0.10.6"
+      "version": "0.10.8"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.6/HallPresenter-linux.tar.gz",
-      "size": 205520844,
-      "sha256": "955ef6fed12f08bb096bee7826bf6446668b68bd516c418598cffd289d91dd55",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.8/HallPresenter-linux.tar.gz",
+      "size": 205531677,
+      "sha256": "74272f958e9da694da286c66240b75c940766c239f7a90b0fa4ec53eb3cba28f",
       "executable": "HallPresenter",
-      "version": "0.10.6"
+      "version": "0.10.8"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.6/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.10.8",
+      "date": "2026-12-09",
+      "notes": {
+        "sv": "Nyheter\n- Under live kommer nästa bild upp på skärmen snabbare när du trycker på piltangenterna.\n- Programmet öppnar i redigeraren när det startar.\n\nFelrättningar\n- Sidor och bilder behåller sin storlek när sidopanelen visas eller döljs, och en bild i textvyn fyller hela ytan.\n- Knappen Redigera / Live står mitt mellan sina ord, med ett streck före Presentera.",
+        "en": "New\n- While live, the next slide reaches the screen faster when you press the arrow keys.\n- The program opens in the editor when it starts.\n\nBug fixes\n- Pages and pictures keep their size when the side panel is shown or hidden, and a picture in the text view fills the space.\n- The Edit / Live switch sits in the middle between its words, with a divider before Present.",
+        "es": "Novedades\n- En vivo, la siguiente diapositiva llega antes a la pantalla al pulsar las flechas.\n- El programa se abre en el editor al iniciarse.\n\nCorrecciones\n- Las páginas y las imágenes conservan su tamaño al mostrar u ocultar el panel lateral, y una imagen en la vista de texto llena todo el espacio.\n- El interruptor Editar / En vivo queda centrado entre sus palabras, con una línea divisoria antes de Presentar.",
+        "fr": "Nouveautés\n- En direct, la diapositive suivante arrive plus vite à l'écran quand vous appuyez sur les flèches.\n- Le programme s'ouvre dans l'éditeur au démarrage.\n\nCorrections\n- Les pages et les images gardent leur taille quand le panneau latéral est affiché ou masqué, et une image dans la vue texte remplit tout l'espace.\n- L'interrupteur Modifier / En direct est centré entre ses mots, avec un trait avant Présenter."
+      }
+    },
     {
       "version": "0.10.6",
       "date": "2026-12-09",
@@ -171,18 +181,8 @@
         "es": "Novedades\n- Archivo → Limpiar la biblioteca mueve a la papelera lo que casi no se usa.\n- Importar muchas canciones muestra el progreso y es más rápido.\n\nCorrecciones\n- El programa ya no se cierra con bibliotecas muy grandes.\n- Las sesiones largas ya no cierran el programa.",
         "fr": "Nouveautés\n- Fichier → Nettoyer la bibliothèque déplace vers la corbeille ce qui sert rarement.\n- L'importation de nombreux chants montre son avancement et est plus rapide.\n\nCorrections\n- Le programme ne se ferme plus avec de très grandes bibliothèques.\n- Les longues sessions ne ferment plus le programme."
       }
-    },
-    {
-      "version": "0.8.18",
-      "date": "2026-11-16",
-      "notes": {
-        "sv": "- Förbättrad stabilitet.\n- Allmänna felrättningar.\n- Nya funktioner.",
-        "en": "- Stability improvements.\n- General bug fixes.\n- New features.",
-        "es": "- Mejoras de estabilidad.\n- Correcciones de errores generales.\n- Nuevas funciones.",
-        "fr": "- Amélioration de la stabilité.\n- Corrections de bugs générales.\n- Nouvelles fonctionnalités."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-09T10:45:11Z"
+  "published": "2026-12-09T15:55:18Z"
 }

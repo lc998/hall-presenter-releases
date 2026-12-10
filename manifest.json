@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.10.8",
+  "latest": "0.10.10",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.8/HallPresenter.zip",
-      "size": 175021617,
-      "sha256": "43b961100ca619ca7f42a1fc9e939255373191142a85256c899b5289861b01cc",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.10/HallPresenter.zip",
+      "size": 175125007,
+      "sha256": "f608ea3c05ac324fe2551c6c45ec13d9181bb03c67674a9c01d1060831bfdf6c",
       "executable": "HallPresenter.exe",
-      "version": "0.10.8"
+      "version": "0.10.10"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.8/HallPresenter-linux.tar.gz",
-      "size": 205531677,
-      "sha256": "74272f958e9da694da286c66240b75c940766c239f7a90b0fa4ec53eb3cba28f",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.10/HallPresenter-linux.tar.gz",
+      "size": 205619993,
+      "sha256": "1d53245e671fcebe842285cf1033d8ae185e7a78d2a267cf17e03d6c47f48912",
       "executable": "HallPresenter",
-      "version": "0.10.8"
+      "version": "0.10.10"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.8/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.10.10",
+      "date": "2026-12-10",
+      "notes": {
+        "sv": "Nyheter\n- Kiosker: en loop spelas på egna skärmar, till exempel i entrén, via en länk i webbläsaren och uppdateras medan du presenterar. Arkiv → Kiosker.\n- En kiosk kan också visas via hallpresenter.com, för skärmar utanför nätverket, och redigeras under Mitt Hall Presenter.\n\nFelrättningar\n- Fönster som öppnas från Inställningar, som bildväljaren, hamnar inte längre bakom Inställningar.\n- En bild som inte går att visa stoppar inte längre en hel kiosk.",
+        "en": "New\n- Kiosks: a loop plays on screens of its own, such as in the entrance, through a link in a web browser, and updates while you present. File → Kiosks.\n- A kiosk can also be shown through hallpresenter.com, for screens outside the network, and edited under My Hall Presenter.\n\nBug fixes\n- Windows opened from Settings, such as the picture browser, no longer drop behind Settings.\n- A slide that cannot be shown no longer stops a whole kiosk.",
+        "es": "Novedades\n- Quioscos: un bucle se reproduce en sus propias pantallas, por ejemplo en la entrada, mediante un enlace en el navegador, y se actualiza mientras presenta. Archivo → Quioscos.\n- Un quiosco también puede mostrarse a través de hallpresenter.com, para pantallas fuera de la red, y editarse en Mi Hall Presenter.\n\nCorrecciones\n- Las ventanas abiertas desde Configuración, como el selector de imágenes, ya no quedan detrás de Configuración.\n- Una diapositiva que no se puede mostrar ya no detiene todo un quiosco.",
+        "fr": "Nouveautés\n- Kiosques : une boucle passe sur ses propres écrans, par exemple dans l'entrée, par un lien dans le navigateur, et se met à jour pendant que vous présentez. Fichier → Kiosques.\n- Un kiosque peut aussi être affiché via hallpresenter.com, pour des écrans hors du réseau, et modifié dans Mon Hall Presenter.\n\nCorrections\n- Les fenêtres ouvertes depuis Paramètres, comme le sélecteur d'images, ne passent plus derrière Paramètres.\n- Une diapositive impossible à afficher n'arrête plus tout un kiosque."
+      }
+    },
     {
       "version": "0.10.8",
       "date": "2026-12-09",
@@ -171,18 +181,8 @@
         "es": "Novedades\n- Archivo → Limpiar la biblioteca muestra lo que se moverá, y puedes conservar lo que quieras.\n- Las ventanas y los cuadros de diálogo se abren más rápido.\n\nCorrecciones\n- La guía del proyecto de demostración ya no muestra otros programas en sus imágenes.",
         "fr": "Nouveautés\n- Fichier → Nettoyer la bibliothèque montre ce qui sera déplacé, et vous pouvez garder ce que vous voulez.\n- Les fenêtres et les boîtes de dialogue s'ouvrent plus vite.\n\nCorrections\n- Le guide du projet de démonstration ne montre plus d'autres programmes dans ses images."
       }
-    },
-    {
-      "version": "0.8.20",
-      "date": "2026-11-17",
-      "notes": {
-        "sv": "Nyheter\n- Arkiv → Rensa biblioteket flyttar det som sällan används till papperskorgen.\n- Import av många sånger visar hur långt den har kommit och går snabbare.\n\nFelrättningar\n- Programmet kraschar inte längre med mycket stora bibliotek.\n- Långa sessioner får inte längre programmet att krascha.",
-        "en": "New\n- File → Clean up the library moves what is seldom used to the trash.\n- Importing many songs shows how far it has come and is faster.\n\nBug fixes\n- The program no longer crashes with very large libraries.\n- Long sessions no longer make the program crash.",
-        "es": "Novedades\n- Archivo → Limpiar la biblioteca mueve a la papelera lo que casi no se usa.\n- Importar muchas canciones muestra el progreso y es más rápido.\n\nCorrecciones\n- El programa ya no se cierra con bibliotecas muy grandes.\n- Las sesiones largas ya no cierran el programa.",
-        "fr": "Nouveautés\n- Fichier → Nettoyer la bibliothèque déplace vers la corbeille ce qui sert rarement.\n- L'importation de nombreux chants montre son avancement et est plus rapide.\n\nCorrections\n- Le programme ne se ferme plus avec de très grandes bibliothèques.\n- Les longues sessions ne ferment plus le programme."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-09T15:57:38Z"
+  "published": "2026-12-10T14:40:00Z"
 }

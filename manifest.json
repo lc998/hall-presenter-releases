@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.10.10",
+  "latest": "0.10.12",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.10/HallPresenter.zip",
-      "size": 175125007,
-      "sha256": "f608ea3c05ac324fe2551c6c45ec13d9181bb03c67674a9c01d1060831bfdf6c",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.12/HallPresenter.zip",
+      "size": 175131933,
+      "sha256": "a41410e7d061d9eb1f14f9f434d451c459430cb5f1b840490851db09e828e140",
       "executable": "HallPresenter.exe",
-      "version": "0.10.10"
+      "version": "0.10.12"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.10/HallPresenter-linux.tar.gz",
-      "size": 205619993,
-      "sha256": "1d53245e671fcebe842285cf1033d8ae185e7a78d2a267cf17e03d6c47f48912",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.12/HallPresenter-linux.tar.gz",
+      "size": 205629376,
+      "sha256": "6de1b0a3fe65eca4bd6b482296174a6582356ad0debd42edc947b94444d81002",
       "executable": "HallPresenter",
-      "version": "0.10.10"
+      "version": "0.10.12"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.8/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.10.12",
+      "date": "2026-12-10",
+      "notes": {
+        "sv": "Nyheter\n- En kiosk kan läggas in som en loop i ett projekt och förblir länkad till kiosken. Arkiv → Importera kiosk som loop.\n- En kioskskärm som hänger upp och ner kan vändas ett halvt varv. Arkiv → Kiosker → Skärmen vriden.\n\nFelrättningar\n- Ett lösenord på en kiosk som visas på hallpresenter.com ger inte längre ett felmeddelande.\n- Länkar du en loop till en kiosk som finns får kiosken loopens bilder, efter en förhandsvisning av vad som skrivs över.",
+        "en": "New\n- A kiosk can be added to a project as a loop and stays linked to the kiosk. File → Import kiosk as loop.\n- A kiosk screen hung upside down can be turned half round. File → Kiosks → Screen turned.\n\nBug fixes\n- A password on a kiosk shown on hallpresenter.com no longer ends in an error message.\n- Linking a loop to an existing kiosk gives the kiosk the loop's slides, after a preview of what is overwritten.",
+        "es": "Novedades\n- Un quiosco puede añadirse a un proyecto como bucle y queda vinculado al quiosco. Archivo → Importar quiosco como bucle.\n- Una pantalla de quiosco colgada boca abajo puede girarse media vuelta. Archivo → Quioscos → Pantalla girada.\n\nCorrecciones\n- Una contraseña en un quiosco que se muestra en hallpresenter.com ya no termina en un mensaje de error.\n- Al vincular un bucle a un quiosco existente, el quiosco recibe las diapositivas del bucle, tras una vista previa de lo que se sobrescribe.",
+        "fr": "Nouveautés\n- Un kiosque peut être ajouté à un projet comme boucle et reste lié au kiosque. Fichier → Importer un kiosque comme boucle.\n- Un écran de kiosque suspendu à l'envers peut être tourné d'un demi-tour. Fichier → Kiosques → Écran tourné.\n\nCorrections\n- Un mot de passe sur un kiosque affiché sur hallpresenter.com ne finit plus par un message d'erreur.\n- Lier une boucle à un kiosque existant donne au kiosque les diapositives de la boucle, après un aperçu de ce qui est remplacé."
+      }
+    },
     {
       "version": "0.10.10",
       "date": "2026-12-10",
@@ -171,18 +181,8 @@
         "es": "Novedades\n- Biblioteca compartida → Canciones → Nueva canción se puede rellenar desde un PDF con la letra y los acordes.\n- El editor de canciones muestra el proyector y la pantalla del escenario mientras escribes la canción.\n\nCorrecciones\n- Las pantallas que siguen al director de canto cambian de parte junto con él.\n- Una parte con solo acordes ya no se convierte en una diapositiva vacía.",
         "fr": "Nouveautés\n- Bibliothèque partagée → Chants → Nouveau chant peut être rempli depuis un PDF avec les paroles et les accords.\n- L’éditeur de chants montre le projecteur et l’écran de scène pendant que vous écrivez le chant.\n\nCorrections\n- Les écrans qui suivent le chef de chant changent de partie en même temps que lui.\n- Une partie composée uniquement d’accords ne devient plus une diapositive vide."
       }
-    },
-    {
-      "version": "0.8.24",
-      "date": "2026-11-20",
-      "notes": {
-        "sv": "Nyheter\n- Arkiv → Rensa biblioteket visar vad som flyttas, och du kan behålla det du vill.\n- Fönster och dialogrutor öppnas snabbare.\n\nFelrättningar\n- Demoprojektets guide visar inte längre andra program i bilderna.",
-        "en": "New\n- File → Clean up the library shows what will be moved, and you can keep what you want.\n- Windows and dialogs open faster.\n\nBug fixes\n- The demo project's guide no longer shows other programs in its pictures.",
-        "es": "Novedades\n- Archivo → Limpiar la biblioteca muestra lo que se moverá, y puedes conservar lo que quieras.\n- Las ventanas y los cuadros de diálogo se abren más rápido.\n\nCorrecciones\n- La guía del proyecto de demostración ya no muestra otros programas en sus imágenes.",
-        "fr": "Nouveautés\n- Fichier → Nettoyer la bibliothèque montre ce qui sera déplacé, et vous pouvez garder ce que vous voulez.\n- Les fenêtres et les boîtes de dialogue s'ouvrent plus vite.\n\nCorrections\n- Le guide du projet de démonstration ne montre plus d'autres programmes dans ses images."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-10T14:40:00Z"
+  "published": "2026-12-10T21:36:44Z"
 }

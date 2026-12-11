@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.10.12",
+  "latest": "0.10.14",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.12/HallPresenter.zip",
-      "size": 175131933,
-      "sha256": "a41410e7d061d9eb1f14f9f434d451c459430cb5f1b840490851db09e828e140",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.14/HallPresenter.zip",
+      "size": 175157683,
+      "sha256": "4db4c20e5d37d0ec008b295ee3a051eb475fc396571f5372dbbabcd3e0857ad4",
       "executable": "HallPresenter.exe",
-      "version": "0.10.12"
+      "version": "0.10.14"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.12/HallPresenter-linux.tar.gz",
-      "size": 205629376,
-      "sha256": "6de1b0a3fe65eca4bd6b482296174a6582356ad0debd42edc947b94444d81002",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.14/HallPresenter-linux.tar.gz",
+      "size": 205657805,
+      "sha256": "4e2a76efcc28cf5308ac67e331997fb8e91ad155620f0b4c7808951c73186e3f",
       "executable": "HallPresenter",
-      "version": "0.10.12"
+      "version": "0.10.14"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.12/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.10.14",
+      "date": "2026-12-11",
+      "notes": {
+        "sv": "Nyheter\n- En bild du lägger till i en kiosk på hallpresenter.com kommer nu också med i den länkade loopen i programmet.\n\nFelrättningar\n- Färre korta stopp när du öppnar Inställningar och stänger kontofönstret.\n- PDF:er och Kiosker-fönstret svarar snabbare.",
+        "en": "New\n- A picture you add to a kiosk on hallpresenter.com now also appears in the linked loop in the program.\n\nBug fixes\n- Fewer short pauses when opening Settings and closing the account window.\n- PDFs and the Kiosks window respond faster.",
+        "es": "Novedades\n- Una imagen que añades a un quiosco en hallpresenter.com ahora también aparece en el bucle vinculado del programa.\n\nCorrecciones\n- Menos pausas breves al abrir Configuración y al cerrar la ventana de la cuenta.\n- Los PDF y la ventana Quioscos responden más rápido.",
+        "fr": "Nouveautés\n- Une image ajoutée à un kiosque sur hallpresenter.com apparaît désormais aussi dans la boucle liée du programme.\n\nCorrections\n- Moins de courtes pauses à l’ouverture des Paramètres et à la fermeture de la fenêtre du compte.\n- Les PDF et la fenêtre Kiosques répondent plus vite."
+      }
+    },
     {
       "version": "0.10.12",
       "date": "2026-12-10",
@@ -171,18 +181,8 @@
         "es": "Novedades\n- Archivo → Importar copia de seguridad del programa combina las bibliotecas y muestra ambas versiones una al lado de la otra cuando la misma canción se cambió en los dos ordenadores.\n- Archivo → Historial de la biblioteca devuelve la biblioteca a como estaba antes.\n\nCorrecciones\n- El aviso de que el cortafuegos bloquea la salida web aparece ahora también después de cambiar de red o de puerto.\n- El programa ya no puede quedarse bloqueado al cambiar el nombre de un proyecto o cerrarse mientras se guarda.",
         "fr": "Nouveautés\n- Fichier → Importer une sauvegarde du programme fusionne les bibliothèques et montre les deux versions côte à côte quand le même chant a été modifié sur les deux ordinateurs.\n- Fichier → Historique de la bibliothèque ramène la bibliothèque à son état antérieur.\n\nCorrections\n- L’avertissement indiquant que le pare-feu bloque la sortie web apparaît désormais aussi après un changement de réseau ou de port.\n- Le programme ne peut plus se figer définitivement quand un projet est renommé ou le programme fermé pendant un enregistrement."
       }
-    },
-    {
-      "version": "0.8.26",
-      "date": "2026-11-21",
-      "notes": {
-        "sv": "Nyheter\n- Delat bibliotek → Sånger → Ny sång kan fyllas i från en PDF med texten och ackorden.\n- Sångredigeraren visar projektorn och scenskärmen medan du skriver sången.\n\nFelrättningar\n- Skärmarna som följer sångledaren byter nu del tillsammans med sångledaren.\n- En del med bara ackord blir inte längre en tom bild.",
-        "en": "New\n- Shared library → Songs → New song can be filled in from a PDF with the words and chords.\n- The song editor shows the projector and the stage screen while you write the song.\n\nBug fixes\n- Screens that follow the song leader now change part together with the leader.\n- A part with only chords no longer becomes an empty slide.",
-        "es": "Novedades\n- Biblioteca compartida → Canciones → Nueva canción se puede rellenar desde un PDF con la letra y los acordes.\n- El editor de canciones muestra el proyector y la pantalla del escenario mientras escribes la canción.\n\nCorrecciones\n- Las pantallas que siguen al director de canto cambian de parte junto con él.\n- Una parte con solo acordes ya no se convierte en una diapositiva vacía.",
-        "fr": "Nouveautés\n- Bibliothèque partagée → Chants → Nouveau chant peut être rempli depuis un PDF avec les paroles et les accords.\n- L’éditeur de chants montre le projecteur et l’écran de scène pendant que vous écrivez le chant.\n\nCorrections\n- Les écrans qui suivent le chef de chant changent de partie en même temps que lui.\n- Une partie composée uniquement d’accords ne devient plus une diapositive vide."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-10T22:52:08Z"
+  "published": "2026-12-11T09:13:47Z"
 }

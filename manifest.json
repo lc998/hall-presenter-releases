@@ -17,11 +17,11 @@
       "version": "0.10.18"
     },
     "macos": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.12/HallPresenter-macos.tar.gz",
-      "size": 122664787,
-      "sha256": "d3d07517a13877af6de6d35bbb7750c07e3bcddb15d7535ef6a94690dc42554d",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.18/HallPresenter-macos.tar.gz",
+      "size": 122724820,
+      "sha256": "316aa1e39a816691404f0893f84689229a7161a910291213082449c8a7c3dacb",
       "executable": "HallPresenter",
-      "version": "0.10.12"
+      "version": "0.10.18"
     },
     "macos-intel": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.12/HallPresenter-macos-intel.tar.gz",
@@ -184,5 +184,5 @@
     }
   ],
   "news": [],
-  "published": "2026-12-15T22:14:07Z"
+  "published": "2026-12-15T22:19:55Z"
 }

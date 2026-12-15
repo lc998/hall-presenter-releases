@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.10.16",
+  "latest": "0.10.18",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.16/HallPresenter.zip",
-      "size": 175168080,
-      "sha256": "154680d9512a1751c46d06f0eee79b773541e02aa8cdb3623aac24f6f2abdeb0",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.18/HallPresenter.zip",
+      "size": 175190752,
+      "sha256": "1599208c602bce02a20af4dc15bf1e616f6e91e61ed8dc7219de37fdbd807092",
       "executable": "HallPresenter.exe",
-      "version": "0.10.16"
+      "version": "0.10.18"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.16/HallPresenter-linux.tar.gz",
-      "size": 205662711,
-      "sha256": "b2777ea0f57e0740538e5a436d0acaf9135f97c06b6f00cd8ced4a731aadabe4",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.18/HallPresenter-linux.tar.gz",
+      "size": 205666161,
+      "sha256": "3641c122d696cd3b99cd0cb85a79fa99bfc86972ce46c5c286de7568002772b7",
       "executable": "HallPresenter",
-      "version": "0.10.16"
+      "version": "0.10.18"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.12/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.10.18",
+      "date": "2026-12-15",
+      "notes": {
+        "sv": "Nyheter\n- Kiosker spelar vidare när programmet stängs eller nätverket försvinner. Arkiv → Kiosker visar vilka skärmar som spelar och när en var offline.\n- Programmet sparar data när datorn är på en uppkoppling med datapott.\n\nFelrättningar\n- Sökningen efter uppdateringar visar bara versioner som finns för din dator, så Mac får sina egna uppdateringar.\n- Färre korta frysningar när biblioteket laddats och när en videobakgrund startar.",
+        "en": "New\n- Kiosks play on when the program closes or the network drops. File → Kiosks shows which screens are playing and when one was offline.\n- The program saves data when the computer is on a metered connection.\n\nBug fixes\n- The update check only offers versions built for your computer, so Macs get their own updates.\n- Fewer short freezes when the library has loaded and when a video background starts.",
+        "es": "Novedades\n- Los quioscos siguen reproduciéndose cuando el programa se cierra o se cae la red. Archivo → Quioscos muestra qué pantallas reproducen y cuándo una estuvo sin conexión.\n- El programa ahorra datos cuando el ordenador usa una conexión de uso medido.\n\nCorrecciones\n- La búsqueda de actualizaciones solo ofrece versiones hechas para tu ordenador, así los Mac reciben sus propias actualizaciones.\n- Menos bloqueos breves cuando la biblioteca termina de cargar y cuando empieza un fondo de vídeo.",
+        "fr": "Nouveautés\n- Les kiosques continuent de jouer quand le programme se ferme ou que le réseau tombe. Fichier → Kiosques indique quels écrans jouent et quand l'un était hors ligne.\n- Le programme économise les données quand l'ordinateur utilise une connexion limitée.\n\nCorrections\n- La recherche de mises à jour ne propose que les versions faites pour votre ordinateur, les Mac reçoivent donc leurs propres mises à jour.\n- Moins de petits blocages quand la bibliothèque a fini de charger et quand un fond vidéo démarre."
+      }
+    },
     {
       "version": "0.10.16",
       "date": "2026-12-11",
@@ -171,18 +181,8 @@
         "es": "Novedades\n- El botón de perfil arriba a la derecha: inicia sesión y comparte la biblioteca de canciones con tu grupo en todos vuestros ordenadores.\n- Las canciones del grupo se pueden leer y editar en hallpresenter.com, en Mi Hall Presenter.\n\nCorrecciones\n- El manejo de imágenes está actualizado y cierra fallos de seguridad conocidos.\n- El programa inicia otras herramientas de forma más segura.",
         "fr": "Nouveautés\n- Le bouton de profil en haut à droite : connectez-vous et partagez la bibliothèque de chants avec votre groupe sur tous vos ordinateurs.\n- Les chants du groupe se lisent et se modifient sur hallpresenter.com, sous Mon Hall Presenter.\n\nCorrections\n- La gestion des images est mise à jour et corrige des failles de sécurité connues.\n- Le programme lance les autres outils de façon plus sûre."
       }
-    },
-    {
-      "version": "0.8.30",
-      "date": "2026-11-23",
-      "notes": {
-        "sv": "Nyheter\n- Sångsidan i webbläsaren fortsätter att visa sångerna om programmet stängs av, och kopplar upp sig själv igen när det startas.\n- Arkiv → Spara sånglistan för offline ger en fil med sångerna som öppnas utan programmet och utan nätverk.\n\nFelrättningar\n- Sångsidan visar nu den nya sånglistan när programmet har startats om.",
-        "en": "New\n- The song page in the browser keeps showing the songs if the program stops, and reconnects by itself when it starts again.\n- File → Save the song list for offline gives a file with the songs that opens without the program and without a network.\n\nBug fixes\n- The song page now shows the new song list after the program has been restarted.",
-        "es": "Novedades\n- La página de canciones del navegador sigue mostrando las canciones si el programa se detiene, y se vuelve a conectar sola cuando se inicia.\n- Archivo → Guardar la lista de canciones para usar sin conexión crea un archivo con las canciones que se abre sin el programa y sin red.\n\nCorrecciones\n- La página de canciones muestra ahora la nueva lista después de reiniciar el programa.",
-        "fr": "Nouveautés\n- La page des chants dans le navigateur continue d’afficher les chants si le programme s’arrête, et se reconnecte d’elle-même à son redémarrage.\n- Fichier → Enregistrer la liste des chants pour hors ligne crée un fichier avec les chants qui s’ouvre sans le programme et sans réseau.\n\nCorrections\n- La page des chants affiche maintenant la nouvelle liste après un redémarrage du programme."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-11T13:23:27Z"
+  "published": "2026-12-15T22:14:07Z"
 }

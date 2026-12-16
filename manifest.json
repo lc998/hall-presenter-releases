@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.10.18",
+  "latest": "0.11.0",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.18/HallPresenter.zip",
-      "size": 175190752,
-      "sha256": "1599208c602bce02a20af4dc15bf1e616f6e91e61ed8dc7219de37fdbd807092",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.0/HallPresenter.zip",
+      "size": 175236147,
+      "sha256": "19b12d2600847ed38b68c609e6f78c61496fbd876ce3e60c0c1ccf48e520fa67",
       "executable": "HallPresenter.exe",
-      "version": "0.10.18"
+      "version": "0.11.0"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.18/HallPresenter-linux.tar.gz",
-      "size": 205666161,
-      "sha256": "3641c122d696cd3b99cd0cb85a79fa99bfc86972ce46c5c286de7568002772b7",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.0/HallPresenter-linux.tar.gz",
+      "size": 205727057,
+      "sha256": "d8a062bf2ef5c187f83dc69018deeeb501ef07becf2b27124aa52f19363cf0c8",
       "executable": "HallPresenter",
-      "version": "0.10.18"
+      "version": "0.11.0"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.10.18/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.11.0",
+      "date": "2026-12-16",
+      "notes": {
+        "sv": "Nyheter\n- Gör hela projekt på hallpresenter.com under Mitt Hall Presenter: loopar, bilder, filmer, PDF:er, texter och bibelställen. Programmet tar emot dem som de är.\n- En kiosk som öppnas från nätet tar med sina bilder, PDF:er och filmer till Delat bibliotek.\n\nFelrättningar\n- Filmer och GIF:ar visas på projektorn i Linux, och text och fönster får rätt storlek på en 4K-skärm.\n- En anteckning som dras till en annan rad eller kolumn tar med sig sin plats.",
+        "en": "New\n- Make whole projects on hallpresenter.com under My Hall Presenter: loops, pictures, films, PDFs, texts and Bible passages. The program takes them in as they are.\n- A kiosk opened from online brings its pictures, PDFs and films into the Shared library.\n\nBug fixes\n- Films and GIFs show on the projector on Linux, and text and windows are the right size on a 4K screen.\n- A note dragged to another line or column takes its place with it.",
+        "es": "Novedades\n- Crea proyectos completos en hallpresenter.com, en Mi Hall Presenter: bucles, imágenes, vídeos, PDF, textos y pasajes bíblicos. El programa los recibe tal cual.\n- Un quiosco abierto desde internet trae sus imágenes, PDF y vídeos a la Biblioteca compartida.\n\nCorrecciones\n- Los vídeos y GIF se ven en el proyector en Linux, y el texto y las ventanas tienen el tamaño correcto en una pantalla 4K.\n- Una nota arrastrada a otra línea o columna se lleva su espacio con ella.",
+        "fr": "Nouveautés\n- Créez des projets complets sur hallpresenter.com, dans Mon Hall Presenter : boucles, images, vidéos, PDF, textes et passages bibliques. Le programme les reçoit tels quels.\n- Un kiosque ouvert depuis internet apporte ses images, PDF et vidéos dans la Bibliothèque partagée.\n\nCorrections\n- Les vidéos et GIF s'affichent sur le projecteur sous Linux, et le texte et les fenêtres ont la bonne taille sur un écran 4K.\n- Une note déplacée vers une autre ligne ou colonne emporte sa place avec elle."
+      }
+    },
     {
       "version": "0.10.18",
       "date": "2026-12-15",
@@ -171,18 +181,8 @@
         "es": "Novedades\n- Tus proyectos se muestran en hallpresenter.com en Mi Hall Presenter, con acordes, y se pueden cambiar allí.\n- Archivo → Abrir proyecto desde internet… abre una lista de la web como proyecto.\n\nCorrecciones\n- A una canción sin autor o tonalidad se le pueden añadir sin guardar una versión nueva.\n- Un proyecto abierto desde la web pone sus canciones en el bucle principal.",
         "fr": "Nouveautés\n- Vos projets apparaissent sur hallpresenter.com dans Mon Hall Presenter, avec les accords, et peuvent y être modifiés.\n- Fichier → Ouvrir un projet en ligne… ouvre une liste du site comme projet.\n\nCorrections\n- Un chant sans auteur ou sans tonalité peut les recevoir sans enregistrer de nouvelle version.\n- Un projet ouvert depuis le site place ses chants dans la boucle principale."
       }
-    },
-    {
-      "version": "0.9.0",
-      "date": "2026-11-25",
-      "notes": {
-        "sv": "Nyheter\n- Profilknappen uppe till höger: logga in och dela sångbiblioteket med din grupp på alla era datorer.\n- Gruppens sånger kan läsas och redigeras på hallpresenter.com under Min Hall Presenter.\n\nFelrättningar\n- Bildhanteringen är uppdaterad och täpper till kända säkerhetshål.\n- Programmet startar andra verktyg på ett säkrare sätt.",
-        "en": "New\n- The profile button at the top right: sign in and share the song library with your group on all your computers.\n- Your group's songs can be read and edited on hallpresenter.com under My Hall Presenter.\n\nBug fixes\n- Picture handling is updated and closes known security holes.\n- The program starts other tools in a safer way.",
-        "es": "Novedades\n- El botón de perfil arriba a la derecha: inicia sesión y comparte la biblioteca de canciones con tu grupo en todos vuestros ordenadores.\n- Las canciones del grupo se pueden leer y editar en hallpresenter.com, en Mi Hall Presenter.\n\nCorrecciones\n- El manejo de imágenes está actualizado y cierra fallos de seguridad conocidos.\n- El programa inicia otras herramientas de forma más segura.",
-        "fr": "Nouveautés\n- Le bouton de profil en haut à droite : connectez-vous et partagez la bibliothèque de chants avec votre groupe sur tous vos ordinateurs.\n- Les chants du groupe se lisent et se modifient sur hallpresenter.com, sous Mon Hall Presenter.\n\nCorrections\n- La gestion des images est mise à jour et corrige des failles de sécurité connues.\n- Le programme lance les autres outils de façon plus sûre."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-16T06:23:55Z"
+  "published": "2026-12-16T11:17:40Z"
 }

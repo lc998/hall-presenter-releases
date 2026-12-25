@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.11.2",
+  "latest": "0.11.4",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.2/HallPresenter.zip",
-      "size": 175404328,
-      "sha256": "0e044843365bd898b34ab4c18a526e6425b6275fa709a1e1d3ca1dd1bd3b5ac5",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.4/HallPresenter.zip",
+      "size": 175613110,
+      "sha256": "ed18301484b765590e1637c578ba05b4e6e74a25c3a861548082e9eb1e632cd9",
       "executable": "HallPresenter.exe",
-      "version": "0.11.2"
+      "version": "0.11.4"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.2/HallPresenter-linux.tar.gz",
-      "size": 205891075,
-      "sha256": "68ab992226b3ebbccd9c9fa7893d9cd3d601e509f9c32f5e07e13a2acb1fd4dc",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.4/HallPresenter-linux.tar.gz",
+      "size": 206026027,
+      "sha256": "04bee378e96c293b5b71ded454b496977db04c025ffe597f74d852feb242421c",
       "executable": "HallPresenter",
-      "version": "0.11.2"
+      "version": "0.11.4"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.0/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.11.4",
+      "date": "2026-12-25",
+      "notes": {
+        "sv": "Nyheter\n- När ett projekt har ändrats både här och på webben visar frågan när det ändrades och vad som skiljer. Välj Bestäm senare för att vänta.\n\nFelrättningar\n- Väljer du webbens version av ett projekt får du också webbens texter.\n- Fönstret svarar nu medan ett projekt med många sånger sparas.",
+        "en": "New\n- When a project has changed both here and on the web, the question shows when it changed and what differs. Choose Decide later to wait.\n\nBug fixes\n- Choosing the web's version of a project now brings the web's texts too.\n- The window now keeps answering while a project with many songs is saved.",
+        "es": "Novedades\n- Cuando un proyecto ha cambiado aquí y en la web, la pregunta muestra cuándo cambió y qué difiere. Elige Decidir más tarde para esperar.\n\nCorrecciones\n- Al elegir la versión de la web de un proyecto se obtienen también los textos de la web.\n- La ventana sigue respondiendo mientras se guarda un proyecto con muchas canciones.",
+        "fr": "Nouveautés\n- Quand un projet a changé ici et sur le web, la question indique quand il a changé et ce qui diffère. Choisissez Décider plus tard pour attendre.\n\nCorrections\n- Choisir la version web d'un projet apporte aussi les textes du web.\n- La fenêtre continue de répondre pendant l'enregistrement d'un projet avec beaucoup de chansons."
+      }
+    },
     {
       "version": "0.11.2",
       "date": "2026-12-23",
@@ -171,18 +181,8 @@
         "es": "Novedades\n- La pantalla de canciones del navegador muestra hasta cuatro páginas una al lado de otra cuando las líneas son cortas, para que toda la canción quepa en una pantalla.\n\nCorrecciones\n- Volver a antes de una importación funciona aunque se hayan hecho dos importaciones seguidas.",
         "fr": "Nouveautés\n- L'écran des chants du navigateur affiche jusqu'à quatre pages côte à côte quand les lignes sont courtes, pour que tout le chant tienne sur un écran.\n\nCorrections\n- Revenir à l'état d'avant une importation fonctionne même quand deux importations ont été faites l'une après l'autre."
       }
-    },
-    {
-      "version": "0.9.4",
-      "date": "2026-11-26",
-      "notes": {
-        "sv": "Nyheter\n- Sånger kan få BPM, taktart och en länk till Spotify, YouTube eller SoundCloud i sångfönstret, och Lyssna öppnar länken i biblioteket.\n- Upphovsrätt och CCLI-nummer har egna fält i sångfönstret.\n\nFelrättningar\n- Fälten i en sång tar bara emot tecken som hör hemma där och säger tydligt vad som är fel.\n- Bibellistan får inte längre fönstret att hacka när onlineöversättningarna laddas.",
-        "en": "New\n- Songs can have a BPM, a time signature and a link to Spotify, YouTube or SoundCloud in the song window, and Listen opens the link in the library.\n- Copyright and CCLI number have their own fields in the song window.\n\nBug fixes\n- A song's fields accept only characters that belong there and say clearly what is wrong.\n- The Bible list no longer makes the window stutter while the online translations load.",
-        "es": "Novedades\n- Las canciones pueden tener BPM, compás y un enlace a Spotify, YouTube o SoundCloud en la ventana de la canción, y Escuchar abre el enlace en la biblioteca.\n- El copyright y el número CCLI tienen sus propios campos en la ventana de la canción.\n\nCorrecciones\n- Los campos de una canción solo aceptan los caracteres que les corresponden y dicen claramente qué está mal.\n- La lista de Biblias ya no hace que la ventana se trabe mientras se cargan las traducciones en línea.",
-        "fr": "Nouveautés\n- Les chants peuvent avoir un BPM, une mesure et un lien vers Spotify, YouTube ou SoundCloud dans la fenêtre du chant, et Écouter ouvre le lien dans la bibliothèque.\n- Le copyright et le numéro CCLI ont leurs propres champs dans la fenêtre du chant.\n\nCorrections\n- Les champs d'un chant n'acceptent que les caractères qui y ont leur place et disent clairement ce qui ne va pas.\n- La liste des Bibles ne fait plus saccader la fenêtre pendant le chargement des traductions en ligne."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-23T22:12:12Z"
+  "published": "2026-12-25T21:49:38Z"
 }

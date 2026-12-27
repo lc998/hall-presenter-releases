@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.11.4",
+  "latest": "0.11.6",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.4/HallPresenter.zip",
-      "size": 175613110,
-      "sha256": "ed18301484b765590e1637c578ba05b4e6e74a25c3a861548082e9eb1e632cd9",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.6/HallPresenter.zip",
+      "size": 175633295,
+      "sha256": "99dced9252ca0e3202d6a5cfd5338efb7368994ecabdb57b4c6f393c72ea6c1c",
       "executable": "HallPresenter.exe",
-      "version": "0.11.4"
+      "version": "0.11.6"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.4/HallPresenter-linux.tar.gz",
-      "size": 206026027,
-      "sha256": "04bee378e96c293b5b71ded454b496977db04c025ffe597f74d852feb242421c",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.6/HallPresenter-linux.tar.gz",
+      "size": 206054228,
+      "sha256": "e6ab4bb2e0be1dafaa30cf647154128754112844a9f357d900b31f8e6fe15f0e",
       "executable": "HallPresenter",
-      "version": "0.11.4"
+      "version": "0.11.6"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.0/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.11.6",
+      "date": "2026-12-27",
+      "notes": {
+        "sv": "Nyheter\n- Öppna ett av dina senaste projekt under Arkiv → Senaste projekt, eller spara en kopia med Arkiv → Spara som.\n- En ny sång, bild eller text hamnar direkt efter den valda i setlistan, i stället för sist.\n\nFelrättningar\n- En svart projektor förblir svart när du går till Redigera och tillbaka.\n- Esc i en textruta avslutar inte längre presentationen.",
+        "en": "New\n- Open one of your latest projects under File → Recent projects, or save a copy with File → Save as.\n- A new song, picture or text goes right after the selected one in the setlist, instead of last.\n\nBug fixes\n- A black projector stays black when you go to Edit and back.\n- Esc in a text box no longer ends the presentation.",
+        "es": "Novedades\n- Abre uno de tus últimos proyectos en Archivo → Proyectos recientes, o guarda una copia con Archivo → Guardar como.\n- Una canción, imagen o texto nuevo va justo después del seleccionado en la lista, en vez de al final.\n\nCorrecciones\n- Un proyector en negro sigue en negro al ir a Editar y volver.\n- Esc en un cuadro de texto ya no termina la presentación.",
+        "fr": "Nouveautés\n- Ouvrez un de vos derniers projets sous Fichier → Projets récents, ou enregistrez une copie avec Fichier → Enregistrer sous.\n- Un nouveau chant, une image ou un texte se place juste après l'élément sélectionné dans la liste, et non plus à la fin.\n\nCorrections\n- Un projecteur noir reste noir quand vous passez à Modifier et revenez.\n- Échap dans une zone de texte ne met plus fin à la présentation."
+      }
+    },
     {
       "version": "0.11.4",
       "date": "2026-12-25",
@@ -171,18 +181,8 @@
         "es": "Novedades\n- El manual está ahora también en inglés, español y francés, en el idioma en que se muestra el programa (Ayuda → Manual).\n- Una canción cambiada en una setlist en hallpresenter.com se guarda como su versión y llega al proyecto en la siguiente sincronización.",
         "fr": "Nouveautés\n- Le manuel existe maintenant aussi en anglais, en espagnol et en français, dans la langue du programme (Aide → Manuel).\n- Un chant modifié dans une setlist sur hallpresenter.com est enregistré comme votre version et arrive dans le projet à la synchronisation suivante."
       }
-    },
-    {
-      "version": "0.9.6",
-      "date": "2026-11-26",
-      "notes": {
-        "sv": "Nyheter\n- Sångskärmen i webbläsaren visar upp till fyra sidor bredvid varandra när raderna är korta, så att hela sången får plats på en skärm.\n\nFelrättningar\n- Att gå tillbaka till före en import fungerar även när två importer gjordes strax efter varandra.",
-        "en": "New\n- The song screen in the browser shows up to four pages side by side when the lines are short, so the whole song fits on one screen.\n\nBug fixes\n- Going back to before an import works even when two imports were made right after each other.",
-        "es": "Novedades\n- La pantalla de canciones del navegador muestra hasta cuatro páginas una al lado de otra cuando las líneas son cortas, para que toda la canción quepa en una pantalla.\n\nCorrecciones\n- Volver a antes de una importación funciona aunque se hayan hecho dos importaciones seguidas.",
-        "fr": "Nouveautés\n- L'écran des chants du navigateur affiche jusqu'à quatre pages côte à côte quand les lignes sont courtes, pour que tout le chant tienne sur un écran.\n\nCorrections\n- Revenir à l'état d'avant une importation fonctionne même quand deux importations ont été faites l'une après l'autre."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-25T21:49:38Z"
+  "published": "2026-12-27T16:04:07Z"
 }

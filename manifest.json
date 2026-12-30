@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.11.6",
+  "latest": "0.12.0",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.6/HallPresenter.zip",
-      "size": 175633295,
-      "sha256": "99dced9252ca0e3202d6a5cfd5338efb7368994ecabdb57b4c6f393c72ea6c1c",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.0/HallPresenter.zip",
+      "size": 176964884,
+      "sha256": "8ffd44b34dc53bb3c04c4ae76ef210d9c1916690c2b942ad2b814f2e025f10d2",
       "executable": "HallPresenter.exe",
-      "version": "0.11.6"
+      "version": "0.12.0"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.6/HallPresenter-linux.tar.gz",
-      "size": 206054228,
-      "sha256": "e6ab4bb2e0be1dafaa30cf647154128754112844a9f357d900b31f8e6fe15f0e",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.0/HallPresenter-linux.tar.gz",
+      "size": 206568992,
+      "sha256": "8748c4696105dfd815112bd53fa9e15eab9d9a361ced011017896cc04ca8cbff",
       "executable": "HallPresenter",
-      "version": "0.11.6"
+      "version": "0.12.0"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.0/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.12.0",
+      "date": "2026-12-30",
+      "notes": {
+        "sv": "Nyheter\n- Se vilka sånger projektorn har visat, dag för dag, inför rapporten till CCLI: Arkiv → Dela och exportera → CCLI-rapport.\n- Upphovspersoner och copyright visas på sångens sista bild. Skriv ert CCLI-licensnummer under Arkiv → Inställningar → Typografi.\n\nFelrättningar\n- Mellanslag visar nästa bild när du presenterar, också efter ett klick på en knapp.\n- En projektfil från någon annan kan inte längre få programmet att kontakta en internetadress.",
+        "en": "New\n- See which songs the projector has shown, day by day, for your report to CCLI: File → Share and export → CCLI report.\n- Writers and copyright are shown on a song's last slide. Enter your CCLI licence number under File → Preferences → Typography.\n\nBug fixes\n- Space shows the next slide while presenting, also after you have clicked a button.\n- A project file from someone else can no longer make the program contact an internet address.",
+        "es": "Novedades\n- Vea qué canciones ha mostrado el proyector, día a día, para su informe a CCLI: Archivo → Compartir y exportar → Informe CCLI.\n- Los autores y el copyright aparecen en la última diapositiva de la canción. Escriba su número de licencia CCLI en Archivo → Preferencias → Tipografía.\n\nCorrecciones\n- La barra espaciadora muestra la diapositiva siguiente al presentar, también después de pulsar un botón.\n- Un archivo de proyecto de otra persona ya no puede hacer que el programa contacte con una dirección de internet.",
+        "fr": "Nouveautés\n- Voyez quels chants le projecteur a affichés, jour par jour, pour votre rapport à CCLI : Fichier → Partager et exporter → Rapport CCLI.\n- Les auteurs et le copyright s'affichent sur la dernière diapositive du chant. Saisissez votre numéro de licence CCLI sous Fichier → Préférences → Typographie.\n\nCorrections\n- La barre d'espace affiche la diapositive suivante pendant la présentation, même après un clic sur un bouton.\n- Un fichier de projet venant d'une autre personne ne peut plus faire contacter une adresse internet au programme."
+      }
+    },
     {
       "version": "0.11.6",
       "date": "2026-12-27",
@@ -171,18 +181,8 @@
         "es": "Novedades\n- Un proyecto guardado ahora se sube completo, con sus imágenes, PDF y vídeos, y Archivo → Abrir proyecto desde internet… lo abre listo en otro ordenador.\n- El proyecto ahora se guarda automáticamente cada cinco minutos.\n\nCorrecciones\n- Las canciones de un proyecto abierto desde internet se pueden editar de nuevo.\n- Un color elegido para una diapositiva ahora se ve sobre la imagen de fondo del proyecto.",
         "fr": "Nouveautés\n- Un projet enregistré est maintenant mis en ligne en entier, avec ses images, PDF et vidéos, et Fichier → Ouvrir un projet en ligne… l'ouvre prêt sur un autre ordinateur.\n- Le projet est désormais enregistré automatiquement toutes les cinq minutes.\n\nCorrections\n- Les chansons d'un projet ouvert depuis le site peuvent de nouveau être modifiées.\n- Une couleur choisie pour une diapositive s'affiche maintenant par-dessus l'image de fond du projet."
       }
-    },
-    {
-      "version": "0.9.8",
-      "date": "2026-11-27",
-      "notes": {
-        "sv": "Nyheter\n- Handboken finns nu också på engelska, spanska och franska, på det språk programmet visas på (Hjälp → Handbok).\n- En sång som ändras i en setlista på hallpresenter.com sparas som din version och kommer in i projektet vid nästa synkronisering.",
-        "en": "New\n- The manual is now also in English, Spanish and French, in the language the program is shown in (Help → Manual).\n- A song changed in a setlist on hallpresenter.com is saved as your version and comes into the project at the next sync.",
-        "es": "Novedades\n- El manual está ahora también en inglés, español y francés, en el idioma en que se muestra el programa (Ayuda → Manual).\n- Una canción cambiada en una setlist en hallpresenter.com se guarda como su versión y llega al proyecto en la siguiente sincronización.",
-        "fr": "Nouveautés\n- Le manuel existe maintenant aussi en anglais, en espagnol et en français, dans la langue du programme (Aide → Manuel).\n- Un chant modifié dans une setlist sur hallpresenter.com est enregistré comme votre version et arrive dans le projet à la synchronisation suivante."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-27T16:04:07Z"
+  "published": "2026-12-30T15:03:56Z"
 }

@@ -17,18 +17,18 @@
       "version": "0.12.0"
     },
     "macos": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.0/HallPresenter-macos.tar.gz",
-      "size": 122767104,
-      "sha256": "cc61364d39e8b9f85fcc823020c575fd81258282e626754ee308ba33f3b2ca2b",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.0/HallPresenter-macos.tar.gz",
+      "size": 123608850,
+      "sha256": "afc8ed779caec4afd34ac6e8b5d99cf3c7a0ded957cb922be11b1db0bbfb799f",
       "executable": "HallPresenter",
-      "version": "0.11.0"
+      "version": "0.12.0"
     },
     "macos-intel": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.11.0/HallPresenter-macos-intel.tar.gz",
-      "size": 151702511,
-      "sha256": "71047bec605e99380e67f34c8d57059f08f2a4bcae0cf2e4b561c5ba7d37d665",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.0/HallPresenter-macos-intel.tar.gz",
+      "size": 152886153,
+      "sha256": "420d736d608962dbf10235f645497f51dc06bce9f22d23c726a927008f440970",
       "executable": "HallPresenter",
-      "version": "0.11.0"
+      "version": "0.12.0"
     }
   },
   "releases": [
@@ -184,5 +184,5 @@
     }
   ],
   "news": [],
-  "published": "2026-12-30T15:03:56Z"
+  "published": "2026-12-30T15:47:59Z"
 }

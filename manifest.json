@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.12.0",
+  "latest": "0.12.2",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.0/HallPresenter.zip",
-      "size": 176964884,
-      "sha256": "8ffd44b34dc53bb3c04c4ae76ef210d9c1916690c2b942ad2b814f2e025f10d2",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.2/HallPresenter.zip",
+      "size": 177101771,
+      "sha256": "7b226c01f40e3ebfaa1774a4ac7eb2ff8846a796667b831429e0aad4d262f58f",
       "executable": "HallPresenter.exe",
-      "version": "0.12.0"
+      "version": "0.12.2"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.0/HallPresenter-linux.tar.gz",
-      "size": 206568992,
-      "sha256": "8748c4696105dfd815112bd53fa9e15eab9d9a361ced011017896cc04ca8cbff",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.2/HallPresenter-linux.tar.gz",
+      "size": 206697940,
+      "sha256": "96ec96b2120c6859e0fbfd714fde72d6caa4fc00e68753b2c7d5e8f8fb8c14e9",
       "executable": "HallPresenter",
-      "version": "0.12.0"
+      "version": "0.12.2"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.0/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.12.2",
+      "date": "2026-12-31",
+      "notes": {
+        "sv": "Nyheter\n- Bildspel kan visa flera bilder på samma sida, rullande bilder eller bilder som du själv placerar: välj bildspelet och sedan Visning.\n- Importera en sång från ett Pages-dokument: Ny sång → Importera från PDF eller Pages….\n\nFelrättningar\n- Foton från telefonen visas rättvända.\n- Delete tar bort bilden du valt i ett bildspel, inte hela bildspelet.",
+        "en": "New\n- Slide shows can show several pictures on one page, rolling pictures, or pictures you place yourself: select the slide show, then View.\n- Import a song from a Pages document: New song → Import from PDF or Pages….\n\nBug fixes\n- Photos from a phone are shown the right way up.\n- Delete removes the picture you chose in a slide show, not the whole slide show.",
+        "es": "Novedades\n- Las presentaciones de imágenes pueden mostrar varias imágenes en una página, imágenes en movimiento o imágenes colocadas por usted: seleccione la presentación y luego Vista.\n- Importe una canción desde un documento de Pages: Nueva canción → Importar desde PDF o Pages….\n\nCorrecciones\n- Las fotos del teléfono se muestran en la orientación correcta.\n- Suprimir quita la imagen elegida de una presentación de imágenes, no la presentación entera.",
+        "fr": "Nouveautés\n- Les diaporamas peuvent afficher plusieurs images sur une page, des images défilantes ou des images que vous placez vous-même : sélectionnez le diaporama, puis Affichage.\n- Importez un chant depuis un document Pages : Nouveau chant → Importer depuis PDF ou Pages….\n\nCorrections\n- Les photos prises au téléphone s'affichent dans le bon sens.\n- Suppr retire l'image choisie d'un diaporama, pas le diaporama entier."
+      }
+    },
     {
       "version": "0.12.0",
       "date": "2026-12-30",
@@ -171,18 +181,8 @@
         "es": "Novedades\n- Insertar → Pasaje bíblico... ahora encuentra un pasaje al escribir algunas de sus palabras.\n- La flecha derecha tras la última diapositiva de una canción muestra primero una página en blanco y luego la primera estrofa de la siguiente, y la selección la sigue.\n\nCorrecciones\n- Una página de la Biblia muestra ahora todos los versículos que caben, no solo uno.\n- Se puede cambiar el fondo durante la presentación: el programa pasa a Editar y lo usa.",
         "fr": "Nouveautés\n- Insérer → Passage biblique... trouve maintenant un passage quand vous tapez quelques-uns de ses mots.\n- La flèche droite après la dernière diapositive d'un chant affiche d'abord une page vide, puis le premier couplet du chant suivant, et la sélection suit.\n\nCorrections\n- Une page biblique affiche maintenant tous les versets qui tiennent, pas un seul.\n- Le fond peut être changé pendant la présentation : le programme passe en mode Modifier et l'utilise."
       }
-    },
-    {
-      "version": "0.10.0",
-      "date": "2026-12-03",
-      "notes": {
-        "sv": "Nyheter\n- Ett sparat projekt går nu online helt, med bilder, PDF:er och videor, och Arkiv → Öppna projekt från online… öppnar det färdigt på en annan dator.\n- Projektet sparas nu automatiskt var femte minut.\n\nFelrättningar\n- Sånger i ett projekt som öppnats från online går att redigera igen.\n- En färg som väljs för en bild syns nu över projektets bakgrundsbild.",
-        "en": "New\n- A saved project now goes online whole, with its pictures, PDFs and videos, and File → Open project from online… opens it ready on another computer.\n- Your project is now saved automatically every five minutes.\n\nBug fixes\n- Songs in a project opened from online can be edited again.\n- A colour chosen for a slide now shows over the project's background picture.",
-        "es": "Novedades\n- Un proyecto guardado ahora se sube completo, con sus imágenes, PDF y vídeos, y Archivo → Abrir proyecto desde internet… lo abre listo en otro ordenador.\n- El proyecto ahora se guarda automáticamente cada cinco minutos.\n\nCorrecciones\n- Las canciones de un proyecto abierto desde internet se pueden editar de nuevo.\n- Un color elegido para una diapositiva ahora se ve sobre la imagen de fondo del proyecto.",
-        "fr": "Nouveautés\n- Un projet enregistré est maintenant mis en ligne en entier, avec ses images, PDF et vidéos, et Fichier → Ouvrir un projet en ligne… l'ouvre prêt sur un autre ordinateur.\n- Le projet est désormais enregistré automatiquement toutes les cinq minutes.\n\nCorrections\n- Les chansons d'un projet ouvert depuis le site peuvent de nouveau être modifiées.\n- Une couleur choisie pour une diapositive s'affiche maintenant par-dessus l'image de fond du projet."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-30T15:47:59Z"
+  "published": "2026-12-31T11:36:54Z"
 }

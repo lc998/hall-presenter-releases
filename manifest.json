@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "latest": "0.12.2",
+  "latest": "0.12.4",
   "packages": {
     "windows": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.2/HallPresenter.zip",
-      "size": 177101771,
-      "sha256": "7b226c01f40e3ebfaa1774a4ac7eb2ff8846a796667b831429e0aad4d262f58f",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.4/HallPresenter.zip",
+      "size": 177116255,
+      "sha256": "1cb1af472e9607685bff298ce4bf11e6a927ff30092ea3957325067f16aa74f2",
       "executable": "HallPresenter.exe",
-      "version": "0.12.2"
+      "version": "0.12.4"
     },
     "linux": {
-      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.2/HallPresenter-linux.tar.gz",
-      "size": 206697940,
-      "sha256": "96ec96b2120c6859e0fbfd714fde72d6caa4fc00e68753b2c7d5e8f8fb8c14e9",
+      "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.4/HallPresenter-linux.tar.gz",
+      "size": 206717961,
+      "sha256": "b5340803fdede6b498b4fd6728a641e976355c039e901ffce09f6fb380b7a6ef",
       "executable": "HallPresenter",
-      "version": "0.12.2"
+      "version": "0.12.4"
     },
     "macos": {
       "url": "https://github.com/lc998/hall-presenter-releases/releases/download/v.0.12.0/HallPresenter-macos.tar.gz",
@@ -32,6 +32,16 @@
     }
   },
   "releases": [
+    {
+      "version": "0.12.4",
+      "date": "2027-01-01",
+      "notes": {
+        "sv": "Nyheter\n- Visa filer från Keynote, Pages och TextEdit som bilder, sida för sida: Delat bibliotek → Importera → Importera filer… (kräver LibreOffice)\n- Bilder som redan är med i bildspelet döljs när du lägger till fler: välj bildspelet och sedan Lägg till bilder…\n\nFelrättningar\n- En fil som inte kan importeras stoppar inte längre de andra, och programmet säger vilka filer som inte kom med och varför.\n- En presentation som inte kan konverteras hindrar inte längre biblioteket från att uppdateras.",
+        "en": "New\n- Show Keynote, Pages and TextEdit files as slides, page by page: Shared library → Import → Import files… (needs LibreOffice)\n- Pictures already in the slide show are hidden when you add more: select the slide show, then Add pictures…\n\nBug fixes\n- A file that cannot be imported no longer stops the others, and the program says which files were left out and why.\n- A presentation that cannot be converted no longer keeps the library from being updated.",
+        "es": "Novedades\n- Muestre archivos de Keynote, Pages y TextEdit como diapositivas, página por página: Biblioteca compartida → Importar → Importar archivos… (requiere LibreOffice)\n- Las imágenes que ya están en la presentación se ocultan al añadir más: seleccione la presentación y luego Añadir imágenes…\n\nCorrecciones\n- Un archivo que no se puede importar ya no detiene a los demás, y el programa indica qué archivos quedaron fuera y por qué.\n- Una presentación que no se puede convertir ya no impide que se actualice la biblioteca.",
+        "fr": "Nouveautés\n- Affichez des fichiers Keynote, Pages et TextEdit comme diapositives, page par page : Bibliothèque partagée → Importer → Importer des fichiers… (nécessite LibreOffice)\n- Les images déjà dans le diaporama sont masquées quand vous en ajoutez : sélectionnez le diaporama, puis Ajouter des images…\n\nCorrections\n- Un fichier qui ne peut pas être importé n'arrête plus les autres, et le programme indique quels fichiers ont été laissés de côté et pourquoi.\n- Une présentation qui ne peut pas être convertie n'empêche plus la mise à jour de la bibliothèque."
+      }
+    },
     {
       "version": "0.12.2",
       "date": "2026-12-31",
@@ -171,18 +181,8 @@
         "es": "Novedades\n- Los músicos pueden poner notas junto a la letra desde sus propias tabletas, con Añadir una nota en la página de canciones de la banda.\n- La vista de diapositivas puede mostrar la vista previa y la biblioteca compartida a su lado, con el botón del panel a la derecha del todo.\n\nCorrecciones\n- El código QR de la pantalla de escenario ahora abre la página donde se elige una pantalla.\n- Ya no se añade una línea de acordes sobre una letra que ya tiene una.",
         "fr": "Nouveautés\n- Les musiciens peuvent placer des notes à côté des paroles depuis leurs propres tablettes, avec Ajouter une note sur la page des chants du groupe.\n- La vue des diapositives peut afficher l'aperçu et la bibliothèque partagée à côté d'elle, avec le bouton du panneau tout à droite.\n\nCorrections\n- Le code QR de l'écran de scène ouvre maintenant la page où l'on choisit un écran.\n- Une ligne d'accords n'est plus ajoutée au-dessus de paroles qui en ont déjà une."
       }
-    },
-    {
-      "version": "0.10.2",
-      "date": "2026-12-04",
-      "notes": {
-        "sv": "Nyheter\n- Infoga → Bibeltext… hittar nu ett bibelställe när du skriver några av dess ord.\n- Högerpil efter en sångs sista bild visar först en tom bild och sedan nästa sångs första vers, och markeringen följer med.\n\nFelrättningar\n- En bibelsida visar nu alla verser som får plats, inte bara en.\n- En bakgrund går att byta under presentation: programmet går till Redigera och använder den.",
-        "en": "New\n- Insert → Bible passage... now finds a passage when you type some of its words.\n- Right arrow after a song's last slide first shows a blank page, then the next song's first verse, and the selection follows.\n\nBug fixes\n- A Bible page now shows every verse that fits, not just one.\n- A background can be changed while presenting: the program goes to Edit and uses it.",
-        "es": "Novedades\n- Insertar → Pasaje bíblico... ahora encuentra un pasaje al escribir algunas de sus palabras.\n- La flecha derecha tras la última diapositiva de una canción muestra primero una página en blanco y luego la primera estrofa de la siguiente, y la selección la sigue.\n\nCorrecciones\n- Una página de la Biblia muestra ahora todos los versículos que caben, no solo uno.\n- Se puede cambiar el fondo durante la presentación: el programa pasa a Editar y lo usa.",
-        "fr": "Nouveautés\n- Insérer → Passage biblique... trouve maintenant un passage quand vous tapez quelques-uns de ses mots.\n- La flèche droite après la dernière diapositive d'un chant affiche d'abord une page vide, puis le premier couplet du chant suivant, et la sélection suit.\n\nCorrections\n- Une page biblique affiche maintenant tous les versets qui tiennent, pas un seul.\n- Le fond peut être changé pendant la présentation : le programme passe en mode Modifier et l'utilise."
-      }
     }
   ],
   "news": [],
-  "published": "2026-12-31T11:36:54Z"
+  "published": "2026-12-31T23:46:56Z"
 }
